@@ -25,7 +25,7 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
 .story-card{min-width:0}
 .story-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 .activity,.about-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
-.activity{padding:32px 0 36px;border-top:1px solid var(--line);align-items:baseline}
+.activity{padding:32px 0 36px;border-top:1px solid var(--line);align-items:start}
 .activity:first-child{border-top:2px solid var(--ink)}
 .activity h2{font:700 clamp(30px,3.7vw,56px)/1.12 var(--display);letter-spacing:-.04em}
 .activity p,.about-copy p{font-size:clamp(17px,1.6vw,23px);line-height:1.52;max-width:680px;letter-spacing:-.012em}
